@@ -1,1 +1,1 @@
-Welcome to the icu wiki!
+Welcome to the MS-ICU wiki!

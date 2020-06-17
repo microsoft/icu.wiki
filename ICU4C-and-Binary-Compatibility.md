@@ -1,6 +1,6 @@
 The C++ language does not have a stable ABI. This means that there is no guarantee of binary compatibility between compilers, or even between the same compiler but with different build options or configurations.
 
-Due to this the version of ICU4C that is part of the Windows operating system only exposes the C APIs. It does not expose any of the C++ APIs.
+Due to this the version of ICU4C that is [part of the Windows operating system](https://docs.microsoft.com/windows/win32/intl/international-components-for-unicode--icu-) only exposes the C APIs. It does not expose any of the C++ APIs.
 
 However, beyond the C versus C++ API and ABI issues, the ICU4C project also has the notion of "public" and "non-public" API, as well as "internal" and "draft" APIs.
 

@@ -1,3 +1,9 @@
+If on Windows 7/8, you get an error message similar to the following, then the UCRT isn't installed yet:
+
+> The program can't start because api-ms-win-crt-*.dll is missing from your computer. Try reinstalling the program to fix this problem.
+
+***
+
 The pre-built binaries of ICU4C for Windows require the "Universal C Runtime" (UCRT) to be installed.
 
 The UCRT (ucrtbase.dll) is included as Windows OS component in Windows 10 and above.
